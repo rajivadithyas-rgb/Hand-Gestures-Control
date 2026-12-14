@@ -1,0 +1,11 @@
+cd C:\Users\rajiv\Projects\gestures
+@"
+build/
+build2/
+out/
+*.exe
+*.obj
+*.pdb
+models/*.onnx
+.vscode/
+"@ | Set-Content -Encoding ascii .gitignore
