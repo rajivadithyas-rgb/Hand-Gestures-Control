@@ -123,7 +123,3 @@ Change the vcpkg path to wherever you cloned it. Use a Release build: a Debug bu
 - The pre- and post-processing here (anchors, box decoding, rotated crop, landmark mapping) is ported to C++ from the OpenCV Zoo reference implementation (Apache 2.0).
 - [OpenCV](https://opencv.org/) for vision and DNN inference.
 - Code written with the help of Claude (Anthropic).
-
-## License
-
-MIT, see `LICENSE`. (Add the file before publishing, or change this line.)
